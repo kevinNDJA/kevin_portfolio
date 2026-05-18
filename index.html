@@ -4,20 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio de Kévin N'DJA Baham | Designer & Éducateur</title>
-    <meta name="description" content="Portfolio de Kévin N'DJA Baham, designer graphique et étudiant en sciences de l'éducation à l'Université de Kara, Togo.">
-    <meta name="keywords" content="Kévin, portfolio, designer graphique, sciences de l'éducation, Togo, Kara, développement web">
+    <meta name="description" content="Portfolio de Kévin N'DJA Baham, designer graphique et étudiant en sciences de l'éducation à l'Université de Kara, Togo. Découvrez mes projets en design, éducation et développement web.">
+    <meta name="keywords" content="Kévin, portfolio, designer graphique, sciences de l'éducation, Togo, Kara, développement web, intégration web, formation">
     <meta name="author" content="Kévin N'DJA Baham">
     <meta name="robots" content="index, follow">
     <meta name="google-adsense-account" content="ca-pub-7997251821184023">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7997251821184023"
-     crossorigin="anonymous"></script>
-
-    <meta property="og:title" content="Portfolio de Kévin N'DJA Baham">
+    <meta name="theme-color" content="#b74b4b">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Portfolio de Kévin N'DJA Baham | Designer & Éducateur">
     <meta property="og:description" content="Découvrez mes projets en design, éducation et développement web.">
     <meta property="og:image" content="img.png">
     <meta property="og:url" content="https://kevinndja.github.io/kevin_portfolio/">
     <meta property="og:type" content="website">
-
+    <meta property="og:locale" content="fr_FR">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portfolio de Kévin N'DJA Baham">
+    <meta name="twitter:description" content="Découvrez mes projets en design, éducation et développement web.">
+    <meta name="twitter:image" content="img.png">
+    
+    <!-- Favicon -->
     <link rel="icon" href="favicon-logo.svg" type="image/svg+xml">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -26,12 +34,50 @@
     <link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512x512.png">
     <link rel="manifest" href="site.webmanifest">
-
+    
+    <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qH8j245gKZmV60lVwmWYhvwg+MsiJBCCNYMt3RDFGCD9FuaxVeQwUYO6LjAgpRg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Styles -->
+    <link rel="preload" href="style.css" as="style">
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Kévin N'DJA Baham",
+      "url": "https://kevinndja.github.io/kevin_portfolio/",
+      "jobTitle": ["Designer Graphique", "Éducateur", "Intégrateur Web"],
+      "sameAs": [
+        "https://wa.me/message/VQN4ALXJA67ZB1",
+        "https://web.facebook.com/profile.php?id=100064609031736&locale=fr_FR",
+        "https://x.com/BasoKeson",
+        "https://github.com/kevinndja"
+      ],
+      "email": "mailto:bahamkevinsonn@gmail.com",
+      "telephone": "+228 93 32 63 88",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kara",
+        "addressCountry": "Togo"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Université de Kara"
+      }
+    }
+    </script>
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7997251821184023" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
@@ -89,9 +135,10 @@
                 <div class="social-icons">
                     <a href="https://wa.me/message/VQN4ALXJA67ZB1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                     <a href="https://web.facebook.com/profile.php?id=100064609031736&locale=fr_FR" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="https://x.com/BasoKeson" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://x.com/BasoKeson" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/kevin-ndja-baham" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                     <a href="https://github.com/kevinndja" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:bahamkevinsonn@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
                 </div>
                 <div class="cta-row">
                     <a href="#contact" class="btn">Me contacter</a>
@@ -211,9 +258,9 @@
                 <p><strong>Adresse:</strong> Attiéda, Kara, Togo</p>
             </div>
 
-            <form class="contact-form" id="contactForm">
-                <input type="text" name="name" placeholder="Votre nom" required>
-                <input type="email" name="email" placeholder="Votre email" required>
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/xrbooree" method="POST">
+                <input type="text" name="name" placeholder="Votre nom" required autocomplete="name">
+                <input type="email" name="email" placeholder="Votre email" required autocomplete="email">
                 <textarea name="message" placeholder="Votre message" required></textarea>
                 <button type="submit" class="btn">Envoyer</button>
                 <p id="formMessage" class="form-message" aria-live="polite"></p>
@@ -222,14 +269,20 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Kévin N'DJA Baham. Tous droits réservés.</p>
+        <p>&copy; <span id="currentYear">2026</span> Kévin N'DJA Baham. Tous droits réservés.</p>
     </footer>
+    
+    <!-- Bouton "Retour en haut" -->
+    <button id="backToTop" class="back-to-top" aria-label="Retourner en haut de la page">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
 
-    <div id="imageModal" class="modal" aria-hidden="true">
+    <div id="imageModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <span id="modalTitle" class="sr-only">Aperçu de l'image</span>
         <button class="close" aria-label="Fermer l'image">&times;</button>
-        <img class="modal-content" id="modalImg" alt="Aperçu plein écran">
+        <img class="modal-content" id="modalImg" alt="">
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
